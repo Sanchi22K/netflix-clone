@@ -18,6 +18,10 @@ This project is a clone of the Netflix homepage UI.
 - Design principles
 
 ---
+Added project preview screenshot
+## Preview
+
+![Preview](preview.png)
 
 Author Sanchi Kathpalia 💻
 
